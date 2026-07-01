@@ -1,0 +1,23 @@
+.DS_Store
+
+# Local secrets
+.env
+.env.*
+server/.env
+server/.env.*
+server/.tokens/
+!.env.example
+!server/.env.example
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Xcode
+DerivedData/
+ios/*.xcodeproj/
+*.xcuserdata/
+*.xcuserstate
+
+# Local runtime output
+artifacts/
