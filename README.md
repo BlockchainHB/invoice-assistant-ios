@@ -4,8 +4,6 @@ A small native iPhone prototype that turns a photographer's post-meeting voice n
 
 This started as a simple 1-hour Cursor hackathon project. The hackathon goal was not to build an accounting platform; it was to prove that a field worker could leave an in-person meeting, talk to their phone, review an invoice, and send it before the context disappeared.
 
-![Invoice Assistant home screen](docs/images/field-invoice-assistant-home.png)
-
 ## Original Problem
 
 Matt is a wedding photographer who spends the day moving between client meetings, shoots, and venues. After an in-person field meeting, he often needs to invoice someone while he is still away from a desk.
